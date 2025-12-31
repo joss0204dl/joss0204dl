@@ -1,0 +1,367 @@
+/* =========================================
+   CONFIGURACIÓN GENERAL
+========================================= */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+body {
+  padding-top: 75px;
+}
+
+/* =========================================
+   NAVBAR TIPO APP (STICKY + BLUR)
+========================================= */
+.navbar-app {
+  background: rgba(22, 155, 85, 0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+  transition: all 0.3s ease;
+}
+
+.navbar-brand img {
+  width: 85px;
+}
+
+/* =========================================
+   NAVBAR MÓVIL
+   ☰ IZQ | LOGO CENTRO | 🛒 DER
+========================================= */
+@media (max-width: 576px) {
+
+  .navbar .container {
+    position: relative;
+    height: 60px;
+  }
+
+  /* BOTÓN */
+  .navbar-toggler {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 5;
+  }
+
+  /* LOGO */
+  .navbar-brand {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 4;
+  }
+
+  .navbar-brand img {
+    width: 75px;
+  }
+
+  /* CARRITO */
+  .carrito-icon {
+    position: fixed;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 22px;
+    color: #fff;
+    text-decoration: none;
+    z-index: 1051;
+  }
+
+  .carrito-icon .badge {
+    position: absolute;
+    top: -6px;
+    right: -10px;
+    font-size: 11px;
+  }
+
+  /* MENÚ DESPLEGABLE */
+  .navbar-collapse {
+    margin-top: 70px;
+    background: rgba(22, 155, 85, 0.97);
+    border-radius: 0 0 18px 18px;
+    padding: 20px 0;
+  }
+
+  .navbar-nav .nav-link {
+    color: #fff;
+    font-size: 18px;
+    padding: 14px 0;
+  }
+}
+
+/* =========================================
+   OCULTAR IMAGEN GRANDE INDEX EN MÓVIL
+========================================= */
+@media (max-width: 576px) {
+  .hero-image,
+  .hero-img,
+  .hero-section img {
+    display: none !important;
+  }
+}
+
+/* =========================================
+   CATEGORÍAS INDEX
+========================================= */
+.card-img-top {
+  height: 160px;
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+/* =========================================
+   MENU.PHP
+========================================= */
+@media (max-width: 768px) {
+
+  .menu-card img {
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 14px;
+  }
+
+  .menu-title {
+    text-align: center;
+    font-size: 1.4rem;
+  }
+}
+
+/* =========================================
+   WHATSAPP FLOTANTE
+========================================= */
+a[href*="whatsapp"] {
+  bottom: 15px !important;
+  right: 15px !important;
+  padding: 12px 16px !important;
+  font-size: 14px !important;
+}
+
+/* =========================================
+   SERVICIOS A DOMICILIO - CENTRAR ICONOS
+========================================= */
+@media (max-width: 992px) {
+  .row img {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+/* =========================================
+   FOOTER - ICONOS SOCIALES
+========================================= */
+footer i,
+footer img {
+  width: 32px;
+  height: 32px;
+  font-size: 32px;
+}
+
+/* Evitar que imágenes pequeñas se deformen */
+img.icon,
+img.social-icon {
+  width: auto;
+  max-width: none;
+}
+
+/* =========================================
+   SERVICIOS A DOMICILIO - CENTRADO TOTAL
+   (desktop + móvil)
+========================================= */
+
+/* Centrar columnas */
+.servicios-domicilio .row {
+  justify-content: center;
+  text-align: center;
+}
+
+/* Centrar iconos/imágenes */
+.servicios-domicilio img {
+  margin: 0 auto 10px auto;
+  display: block;
+}
+
+/* Tamaño uniforme en desktop */
+@media (min-width: 992px) {
+  .servicios-domicilio img {
+    max-width: 60px;
+  }
+}
+
+/* Tamaño en móvil */
+@media (max-width: 576px) {
+  .servicios-domicilio img {
+    max-width: 50px;
+  }
+}
+
+
+/* =========================================
+   SERVICIOS A DOMICILIO - FIX DESKTOP + MOBILE
+========================================= */
+
+.servicios-domicilio .row {
+  justify-content: center;
+}
+
+.servicios-domicilio .col-md-3 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Iconos */
+.servicios-domicilio img {
+  width: 50px;
+  margin-bottom: 10px;
+}
+
+/* Desktop: mejor balance visual */
+@media (min-width: 992px) {
+  .servicios-domicilio .col-md-3 {
+    max-width: 220px;
+  }
+}
+
+/* =========================================
+   CATEGORÍAS – FIX IMÁGENES CUADRADAS (MÓVIL)
+========================================= */
+@media (max-width: 576px) {
+
+  /* Contenedor de la card */
+  .category-card,
+  .card {
+    border-radius: 14px;
+    overflow: hidden;
+  }
+
+  /* Imagen de la categoría */
+  .category-card img,
+  .card-img-top {
+    width: 100%;
+    aspect-ratio: 1 / 1;   /* 🔥 CUADRADA */
+    object-fit: cover;     /* no se deforma */
+    object-position: center;
+  }
+}
+
+@media (max-width: 576px) {
+  .category-card img,
+  .card-img-top {
+    border-radius: 12px;
+  }
+}
+
+/* =========================================
+   SECCIÓN HERO / ESTADÍSTICAS
+   FORZAR CENTRADO EN MÓVIL
+========================================= */
+@media (max-width: 576px) {
+
+  /* Contenedor general */
+  .container {
+    text-align: center;
+  }
+
+  /* Filas que contienen estadísticas */
+  .row {
+    justify-content: center;
+  }
+
+  /* Columnas de estadísticas */
+  .row > [class^="col"] {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+
+  /* Números grandes (500+, 50+, etc) */
+  .row h3,
+  .row h4,
+  .row h5 {
+    text-align: center;
+  }
+
+  /* Texto debajo */
+  .row p {
+    text-align: center;
+    max-width: 280px;
+  }
+
+  /* Botones arriba */
+  .btn,
+  .hero-buttons a {
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+  }
+}
+
+/* =========================================
+   CENTRAR STATS HERO (MÓVIL)
+========================================= */
+@media (max-width: 576px) {
+
+  /* Contenedor principal */
+  .mt-5.d-flex {
+    justify-content: center !important;
+  }
+
+  /* Cada bloque */
+  .mt-5.d-flex > div {
+    width: 100%;
+    max-width: 260px;
+    text-align: center;
+  }
+}
+
+/* =========================================
+   MENU - ESPACIO SUPERIOR (MÓVIL)
+========================================= */
+@media (max-width: 576px) {
+
+  h1,
+  .menu-title,
+  .titulo-menu {
+    margin-top: 30px !important;
+  }
+}
+
+/* =========================================
+   CATEGORÍAS MENU (MÓVIL)
+========================================= */
+@media (max-width: 576px) {
+
+  .categorias,
+  .menu-categorias,
+  .filtros-menu {
+    display: flex;
+    justify-content: center;
+    gap: 12px;            /* MÁS espacio */
+    row-gap: 14px;        /* Espacio vertical */
+    margin-top: 20px;
+    margin-bottom: 25px;
+  }
+
+  .categorias button,
+  .menu-categorias button,
+  .filtros-menu button {
+    padding: 8px 16px;
+    font-size: 14px;
+    border-radius: 20px;
+  }
+}
+
+
+.page-carrito h2 {
+  margin-top: 100px;
+}
+
+@media (max-width: 576px) {
+  .page-carrito h2 {
+    margin-top: 50px;
+  }
+}
